@@ -1,298 +1,295 @@
-<div align="center">
-
-  <!-- Visitor Counter -->
-  <p align="right">
-    <img src="https://komarev.com/ghpvc/?username=prajaktabhambar-Builds&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </p>
-
-  <!-- Welcome Heading -->
-  <h1>Welcome Visitor 👋, I'm Prajakta Bhambar</h1>
-
-  <p>
-    <b>Computer Engineering Student | Software Developer | AI/ML & DSA Enthusiast | Hackathon Finalist</b>
-  </p>
-
-  <!-- Animated Typing SVG -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00F2FE&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student+%7C+Aspiring+SDE;AI+%2F+ML+%26+Agentic+AI+Explorer;Hackathon+Finalist+%7C+%E2%82%B930%2C000+Prize+Winner;Building+Real-World+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-
-  <br/><br/>
-
-  <!-- Social Badges Row -->
-  <a href="https://www.linkedin.com/in/prajakta-bhambar-231364312/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:prajaktabhambar@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/prajaktabhambar-Builds">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
-</div>
-
-<br/>
-
----
-
-### 📌 About Me
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🧘 Professional Journey
-- 🎓 **Computer Engineering Student** passionate about software craftsmanship.
-- 💻 Deeply interested in **Software Development, DSA, AI/ML, and Full-Stack Development**.
-- 🚀 Dedicated to designing and building **innovative solutions for real-world problems**.
-- 🌱 Actively learning **Advanced DSA, Full-Stack, AI/ML & Agentic AI**.
-- 🎯 Aspiring **Software Developer (SDE)** seeking impactful opportunities.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌐 Hackathons & Achievements
-- 🥈 **First Runner-Up — Hackspectra 2.0** (Won **₹30,000 Cash Prize**)
-- 🏆 **Finalist — Hack Better Than Me Hackathon**
-- 👩‍💻 **Participant — Women Who Master Hackathon**
-- 🎖️ **CampusCrew 100K Milestone Honor Certificate**
-- 🌟 Active competitor & contributor in tech summits and hackathons.
-
-</td>
-</tr>
-</table>
-
----
-
-### 🚀 My Tech Stack
-
-<table>
-  <tr>
-    <th width="50%" align="center">🎨 Frontend & Mobile</th>
-    <th width="50%" align="center">⚙️ Backend & Languages</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,javascript,bootstrap,react" alt="Frontend" /><br/>
-      <img src="https://skillicons.dev/icons?i=androidstudio,java" alt="Mobile Development" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,php" alt="Languages" /><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Frameworks" />
-    </td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">🗄️ Database & AI / ML</th>
-    <th width="50%" align="center">🛠️ Tools & Environments</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" alt="Databases" /><br/>
-      <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" alt="AI / ML" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Developer Tools" />
-    </td>
-  </tr>
-</table>
-
----
-
-### ✨ Featured Projects ✨
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🩸 <a href="https://github.com/prajaktabhambar-Builds">BloodLink AI</a></h4>
-      <p>AI-powered blood donor discovery and emergency blood management system.</p>
-      <b>Tech Stack:</b> <code>Python</code> <code>AI/ML</code> <code>Web</code> <code>Database</code><br/>
-      <b>Key Features:</b>
-      <ul>
-        <li>🔎 Compatible donor discovery</li>
-        <li>📍 Location-based emergency matching</li>
-        <li>🚨 Real-time assistance alerts</li>
-      </ul>
-      <img src="https://img.shields.io/badge/STATUS-OPEN--SOURCE-blue?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🚦 <a href="https://github.com/prajaktabhambar-Builds/Marg-Vedha2.0">Marg Vedha 3.0</a></h4>
-      <p>AI-driven smart transportation & traffic management system using computer vision.</p>
-      <b>Tech Stack:</b> <code>Python</code> <code>YOLO</code> <code>BoT-SORT</code> <code>Q-Learning</code><br/>
-      <b>Key Features:</b>
-      <ul>
-        <li>🚗 Automated vehicle detection</li>
-        <li>📊 Real-time traffic density analysis</li>
-        <li>🧠 Intelligent adaptive signal decisions</li>
-      </ul>
-      <img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧠 <a href="https://github.com/prajaktabhambar-Builds">PersonaOS</a></h4>
-      <p>Agentic AI-based personalized system for workflow automation and decision-making.</p>
-      <b>Tech Stack:</b> <code>Python</code> <code>Agentic AI</code> <code>LLM</code> <code>APIs</code><br/>
-      <b>Key Features:</b>
-      <ul>
-        <li>🤖 Autonomous multi-agent coordination</li>
-        <li>🧠 User persona modeling & memory</li>
-        <li>⚡ End-to-end task automation</li>
-      </ul>
-      <img src="https://img.shields.io/badge/STATUS-IN--PROGRESS-yellow?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>📄 <a href="https://github.com/prajaktabhambar-Builds/Smart-Resume-Analyzer">Smart Resume Analyzer</a></h4>
-      <p>Intelligent NLP parser evaluating candidate resumes against job role requirements.</p>
-      <b>Tech Stack:</b> <code>Python</code> <code>NLP</code> <code>Streamlit</code> <code>PyPDF2</code><br/>
-      <b>Key Features:</b>
-      <ul>
-        <li>📄 Candidate skills & experience extraction</li>
-        <li>📊 Match score & keyword gap analysis</li>
-        <li>💡 Smart recommendations for candidates</li>
-      </ul>
-      <img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📱 <a href="https://github.com/prajaktabhambar-Builds/JAVA-PROJECTS">Student Grade Management</a></h4>
-      <p>Native Android application for managing, calculating, and storing academic records.</p>
-      <b>Tech Stack:</b> <code>Java</code> <code>Android Studio</code> <code>SQLite</code><br/>
-      <b>Key Features:</b>
-      <ul>
-        <li>👨‍🎓 Student profile & enrollment tracking</li>
-        <li>📊 Automated GPA / grade calculation</li>
-        <li>💾 Offline-first local database storage</li>
-      </ul>
-      <img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>📢 <a href="https://github.com/prajaktabhambar-Builds/web-design-courses">Digital Notice Board</a></h4>
-      <p>Centralized digital web platform for disseminating announcements and circulars.</p>
-      <b>Tech Stack:</b> <code>PHP</code> <code>MySQL</code> <code>HTML</code> <code>CSS</code><br/>
-      <b>Key Features:</b>
-      <ul>
-        <li>📌 Category-wise notice publishing</li>
-        <li>🔐 Role-based administration dashboard</li>
-        <li>📱 Responsive UI for student viewing</li>
-      </ul>
-      <img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📚 <a href="https://github.com/prajaktabhambar-Builds/Book_recommendation_Using_AI">Library Management System</a></h4>
-      <p>Software application for cataloging books, managing circulation, and tracking returns.</p>
-      <b>Tech Stack:</b> <code>Python</code> <code>SQLite</code> <code>Tkinter</code><br/>
-      <img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/prajaktabhambar-Builds/AI_Assistent">AI Assistant</a></h4>
-      <p>Interactive intelligent conversational assistant designed to automate daily developer tasks.</p>
-      <b>Tech Stack:</b> <code>Python</code> <code>LLM</code> <code>Automation</code><br/>
-      <img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=flat-square" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 🏆 Achievements
 
 <div align="center">
-  <img src="https://img.shields.io/badge/🥈%20Hackspectra%202.0-First%20Runner--Up-gold?style=for-the-badge" alt="Hackspectra 2.0" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/💰%20Prize-₹30,000-success?style=for-the-badge" alt="Prize" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/🏆%20Hack%20Better%20Than%20Me-Finalist-blue?style=for-the-badge" alt="Finalist" />
-</div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:667eea,50:764ba2,100:00d4ff&text=PRAJAKTA%20BHAMBAR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Innovator%20%7C%20AI%20Explorer&descAlignY=58&descSize=17" width="100%"/>
 
-- 🥈 **First Runner-Up** — *Hackspectra 2.0* (Won **₹30,000 Cash Prize**)
-- 🏆 **Finalist** — *Hack Better Than Me Hackathon*
-- 👩‍💻 **Participant** — *Women Who Master Hackathon*
-- 🎖️ **CampusCrew** — *100K Milestone Honor Certificate*
+# Hey, I'm Prajakta! 👋
 
----
+### Computer Engineering Student | Aspiring Software Engineer
 
-### 📜 Certifications
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Into+Reality;Exploring+AI%2FML+%26+Agentic+AI;Code.+Create.+Innovate.+Repeat.)](https://git.io/typing-svg)
 
-| Certification | Focus Domain |
-| :--- | :--- |
-| 🎓 **DBMS** | Database Management & Architecture |
-| 🍃 **MongoDB CRUD** | Document Databases & Operations |
-| 🤖 **AI/ML** | Artificial Intelligence & Machine Learning |
-| 💻 **IBM Skills** | Enterprise Software Development & Cloud |
-| 🎖️ **CampusCrew** | Community Achievement & Leadership |
-| 👩‍💻 **Women Who Master** | Hackathon Excellence & Collaboration |
+<a href="https://github.com/prajaktabhambar-Builds">
+<img src="https://komarev.com/ghpvc/?username=prajaktabhambar-Builds&label=PROFILE+VISITORS&color=764ba2&style=for-the-badge"/>
+</a>
 
----
+<a href="https://www.linkedin.com/in/prajakta-bhambar-231364312/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:prajaktabhambar@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/prajaktabhambar-Builds">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
 
-### 🧩 Coding & Technical Proficiency
-
-```text
-C / C++                ███████████████░░░  75%
-Java                   ████████████████░░  80%
-Python                 ██████████████░░░░  70%
-DSA                    ███████████████░░░  75%
-Web Development        █████████████░░░░░  65%
-Android Development    ████████████░░░░░░  60%
-AI / ML                ████████████░░░░░░  60%
-```
-
----
-
-### 🌱 Currently Learning
-
-```text
-🧩 Advanced Data Structures & Algorithms (DSA)
-🌐 Scalable Full-Stack Web Development
-🤖 Artificial Intelligence & Machine Learning
-🧠 Agentic AI & Autonomous Multi-Agent Frameworks
-📱 Advanced Android Development Architecture
-☁️ Cloud & Scalable Backend Technologies
-```
-
----
-
-### 🎯 2026 Goals
-
-- 🚀 **Master Data Structures & Algorithms** for top-tier problem solving
-- 💻 **Ship production-level applications** with modern design & architecture
-- 🤖 **Deep-dive into Agentic AI** and LLM-powered autonomous tooling
-- 🌐 **Excel as a Full-Stack Developer**
-- 🏆 **Compete in and win national hackathons**
-- 💼 **Secure an impactful Software Engineering (SDE) role**
-- 🌍 **Contribute meaningfully to Open Source projects**
-
----
-
-### 📊 GitHub Stats & Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=prajaktabhambar-Builds&theme=tokyonight&hide_border=true&ring=00F2FE&fire=00F2FE&currStreakNum=00F2FE" height="175" alt="GitHub Streak" />
-  &nbsp;&nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prajaktabhambar-Builds&theme=tokyonight" height="175" alt="GitHub Profile Details" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=prajaktabhambar-Builds&theme=tokyonight" height="175" alt="Top Languages" />
 </div>
 
 ---
 
 <div align="center">
 
-  ### 💡 Code • Build • Learn • Repeat
+## ✨ Explore My Profile
 
-  <p>⭐ <i>Thanks for stopping by! Feel free to explore my repositories or connect with me.</i></p>
+[👩‍💻 About Me](#-about-me) •
+[🛠️ Skills](#-tech-stack) •
+[🚀 Projects](#-featured-projects) •
+[🏆 Achievements](#-achievements) •
+[📊 GitHub Stats](#-github-analytics)
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,14,24&height=100&section=footer" width="100%" />
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+<img align="right" width="160" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+- 🎓 Computer Engineering Student at SNJB's College of Engineering.
+- 💻 Interested in Software Development and Problem Solving.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Agentic AI.
+- 🚀 Passionate about developing real-world solutions.
+- 🌱 Learning DSA, Full-Stack Development and AI technologies.
+- 🎯 Aspiring Software Development Engineer.
+
+<br clear="right"/>
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,javascript,php&theme=dark"/>
+</p>
+
+### 🌐 Web & Mobile Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,androidstudio&theme=dark"/>
+</p>
+
+### 🗄️ Database & Developer Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode&theme=dark"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+### 01 | 🚦 Marg Vedha 3.0
+
+<a href="https://github.com/prajaktabhambar-Builds/Marg-Vedha2.0">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-764ba2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+AI-driven Smart Transportation and Traffic Management System.
+
+**Tech:** Python · YOLO · BoT-SORT · Q-Learning
+
+<details>
+<summary>✨ Explore project features</summary>
+
+- Automated vehicle detection.
+- Real-time traffic density analysis.
+- Intelligent adaptive traffic signals.
+- Smart transportation management.
+
+</details>
+
+<div align="center">
+
+### 02 | 🧠 PersonaOS
+
+<a href="https://github.com/prajaktabhambar-Builds">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-764ba2?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+Agentic AI-based personalized workflow automation system.
+
+**Tech:** Python · Agentic AI · LLMs · APIs
+
+<details>
+<summary>✨ Explore project features</summary>
+
+- Multi-agent coordination.
+- User persona modeling.
+- Intelligent workflow automation.
+- AI-powered task assistance.
+
+</details>
+
+<div align="center">
+
+### 03 | 📄 Smart Resume Analyzer
+
+<a href="https://github.com/prajaktabhambar-Builds/Smart-Resume-Analyzer">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-764ba2?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+An intelligent resume analysis tool.
+
+**Tech:** Python · NLP · Streamlit · PyPDF2
+
+<details>
+<summary>✨ Explore project features</summary>
+
+- Resume information extraction.
+- Skills identification.
+- Job description matching.
+- Keyword gap analysis.
+
+</details>
+
+<div align="center">
+
+### 04 | 📱 Student Grade Management
+
+<a href="https://github.com/prajaktabhambar-Builds/JAVA-PROJECTS">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-764ba2?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+Android application for student records and grade calculation.
+
+**Tech:** Java · Android Studio · SQLite
+
+<details>
+<summary>✨ Explore project features</summary>
+
+- Student profile management.
+- Academic record management.
+- Automatic grade calculation.
+- Offline database storage.
+
+</details>
+
+<div align="center">
+
+### 05 | 📢 Digital Notice Board
+
+<a href="https://github.com/prajaktabhambar-Builds/web-design-courses">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-764ba2?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+A web platform for publishing and managing college announcements.
+
+**Tech:** PHP · MySQL · HTML · CSS · JavaScript
+
+<details>
+<summary>✨ Explore project features</summary>
+
+- Category-wise notices.
+- Admin dashboard.
+- Notice management.
+- Student-friendly interface.
+
+</details>
+
+<div align="center">
+
+### 06 | 📚 Library Management System
+
+<a href="https://github.com/prajaktabhambar-Builds/Book_recommendation_Using_AI">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-764ba2?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+Application for managing books and library records.
+
+**Tech:** Python · SQLite · Tkinter
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🥈%20FIRST%20RUNNER%20UP-HACKSPECTRA%202.0-8B5CF6?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/💰%20CASH%20PRIZE-₹30,000-16A085?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/🏆%20NATIONAL%20FINALIST-HBTM%202026-2878C8?style=for-the-badge"/>
+
+</div>
+
+- 🥈 First Runner-Up – HackSpectra 2.0.
+- 💰 Won ₹30,000 for an AI-driven Smart Transportation System.
+- 🏆 National Hackathon Finalist – Hack Better Than Me 2026.
+- 👩‍💻 Women Who Master Hackathon Participant.
+- 🎖️ CampusCrew 100K Milestone Honor Certificate.
+
+---
+
+## 🌱 Currently Learning
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Full--Stack%20Development-00A6ED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-16A085?style=flat-square"/>
+<img src="https://img.shields.io/badge/Agentic%20AI-EA580C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Android%20Development-3DDC84?style=flat-square"/>
+
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prajaktabhambar-Builds&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=prajaktabhambar-Builds&theme=tokyonight&hide_border=true"/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajaktabhambar-Builds&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+### 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prajaktabhambar-Builds&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+### Have an idea? Let's build something amazing together! 🚀
+
+<a href="https://www.linkedin.com/in/prajakta-bhambar-231364312/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:prajaktabhambar@gmail.com">
+<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<br/><br/>
+
+### 💜 Code. Create. Innovate. Repeat.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:00d4ff&height=120&section=footer" width="100%"/>
 
 </div>
